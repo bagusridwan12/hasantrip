@@ -1,0 +1,40 @@
+/* admin.css */
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #f4f6f9;
+}
+
+.table th {
+    border-top: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+.btn {
+    border-radius: 6px;
+}
+
+.card {
+    border-radius: 10px;
+}
+
+.custom-switch .custom-control-label::before {
+    height: 1.25rem;
+    width: 2.25rem;
+    border-radius: 2rem;
+}
+.custom-switch .custom-control-label::after {
+    width: calc(1.25rem - 4px);
+    height: calc(1.25rem - 4px);
+    border-radius: 50%;
+}
+.custom-control-input:checked ~ .custom-control-label::before {
+    background-color: #28a745;
+    border-color: #28a745;
+}

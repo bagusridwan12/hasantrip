@@ -1,0 +1,172 @@
+/* hasantrip.css */
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #F8F9FA; /* Sangat bersih dan netral */
+    color: #334155; /* Teks slate/abu-abu gelap agar elegan */
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image: url('../images/bali-pattern.png');
+    background-size: 400px; /* Ukuran pola yang pas, tidak terlalu rapat */
+    background-repeat: repeat;
+    opacity: 0.06; /* Sangat tipis agar terlihat premium dan tidak penuh */
+    z-index: -1;
+    pointer-events: none;
+}
+
+.hero {
+    background-image: url('../images/hero-slider-2.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.hero.inner-page {
+    height: 60vh;
+    min-height: 400px;
+}
+
+.hero:before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(30, 41, 59, 0.75); /* Slate/blue-grey overlay to match Lempuyang */
+}
+
+.hero .intro-wrap {
+    position: relative;
+    z-index: 1;
+}
+
+.site-navbar-target {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #ffffff !important;
+}
+
+.btn.btn-primary {
+    background-color: #FF6B35 !important;
+    border-color: #FF6B35 !important;
+    color: #ffffff !important;
+}
+
+.btn.btn-primary:hover, .btn.btn-primary:focus {
+    background-color: #e55a2b !important;
+    border-color: #e55a2b !important;
+    box-shadow: 0 4px 10px rgba(255, 107, 53, 0.4) !important;
+}
+
+.text-primary {
+    color: #FF6B35 !important;
+}
+
+.timeline {
+    border-left: 2px dashed #ddd;
+    padding-left: 20px;
+    margin-left: 10px;
+}
+.timeline .d-flex {
+    position: relative;
+}
+.timeline .d-flex::before {
+    content: '';
+    position: absolute;
+    left: -27px;
+    top: 5px;
+    width: 12px;
+    height: 12px;
+    background: #FF6B35;
+    border-radius: 50%;
+}
+
+.badge-primary {
+    background-color: #004D40;
+}
+.badge-info {
+    background-color: #FF6B35;
+    color: #fff;
+}
+.bg-primary {
+    background-color: #004D40 !important;
+}
+
+.booking-widget {
+    border-top: 5px solid #FF6B35 !important;
+}
+
+/* Styling for package card image slider navigation */
+.owl-package-card {
+    position: relative;
+}
+
+.owl-package-card .owl-nav {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 0;
+    transform: translateY(-50%);
+    display: flex;
+    justify-content: space-between;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 10;
+}
+
+.owl-package-card:hover .owl-nav {
+    opacity: 1;
+    visibility: visible;
+}
+
+.owl-package-card .owl-nav button.owl-prev,
+.owl-package-card .owl-nav button.owl-next {
+    transform: translateY(-50%);
+    background: transparent !important;
+    border: none !important;
+    padding: 0 10px !important;
+    outline: none !important;
+    cursor: pointer;
+    z-index: 100;
+}
+
+.owl-package-card .nav-btn-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 50%;
+    color: #333;
+    font-size: 14px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    transition: all 0.2s ease;
+    pointer-events: none; /* Let the button catch the click */
+}
+
+.owl-package-card .owl-nav button:hover .nav-btn-icon {
+    background: #FF6B35;
+    color: #fff;
+}
+
+.owl-package-card .owl-stage { cursor: pointer; }
+.owl-package-card img, .media-1 > a > img {
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+}
+.owl-gallery img {
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+}
